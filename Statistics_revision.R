@@ -1,5 +1,5 @@
 # =============================================================================
-# Statistics_revision.R
+# Statistics_paired.R
 #   Additional analyses added during revision (Methods 2.4-2.5)
 #
 #   1. Station-level pairing of UUV and Net profiles (same rule as
