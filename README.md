@@ -2,6 +2,14 @@
 
 R scripts for the statistical analyses and figures of a comparative study of plankton diversity detection based on environmental DNA (eDNA) collected by an uncrewed underwater vehicle (UUV) and by conventional net sampling across Korean coastal waters.
 
+## Citation
+
+If you use these scripts or the dataset, please cite:
+
+Lee, S. B., Ji, C. W., & Kwak, I.-S. (in press). Comparative assessment of plankton diversity detection based on environmental DNA collected by uncrewed underwater vehicle and conventional net sampling across Korean coastal waters. *Environmental DNA*. https://doi.org/10.1002/edn3.70422
+
+Dataset: Dryad, https://doi.org/10.5061/dryad.xksn02vx7
+
 ## Overview
 
 The study compares two methods at paired stations across five coastal regions bordering the Korean Peninsula: the South Sea, East Sea, Yellow Sea, Jeju Sea, and Seogwipo Sea. Samples were collected in April 2024 (spring).
@@ -15,7 +23,7 @@ The dataset comprises 125 profiles: 63 UUV samples and 62 net hauls from 63 stat
 
 ## Data
 
-The scripts use one processed dataset, `MetaK90_location.csv`, deposited in Dryad (see the Data Availability Statement of the manuscript).
+The scripts use one processed dataset, `MetaK90_location.csv`, deposited in Dryad (https://doi.org/10.5061/dryad.xksn02vx7). The same data are provided as Supplementary Data S1 of the article.
 
 - **Contents:** a genus × profile read-count matrix for all 125 profiles and 596 plankton genera.
   - Rows 1–4: sampling method, region, latitude, and longitude of each profile.
